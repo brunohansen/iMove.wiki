@@ -37,6 +37,10 @@ To evaluate a set of Move Method recommendations, the plug-in shows the evaluati
 
 Finally, to help validate the results obtained, the iMove allows comparing a Move Method recommendation file against a Move Method suggestion file of correct Move Method refactorings.
 
+# iMove Dataset
+
+A copy of modified versions of the subject software is in a diferent repository available at [iMove-Dataset](brunohansen/iMove-Dataset) and a copy of the gold sets is available at [Data/gold_sets](/brunohansen/iMove/tree/master/Data/gold_sets) folder.
+
 
 
 
