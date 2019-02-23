@@ -4,7 +4,7 @@ iMove and available at [releases page](https://github.com/brunohansen/iMove/rele
 
 iMove takes the source code of the software under development as input, allowing the calculation of metrics and evaluation of the Move Methods refactorings. To calculate a metric, the user selects the method or class and chooses the metric to be calculated from the menu (Figure 1). After this selection, iMove calculates the desired metric using one of the Equations CAMC and IUC for classes and one of the Equations MDC and MUC for methods.
 
-![iMove Menu](moveMenu.png)
+![iMove Menu](moveMenu.png Figure 1)
 
 Figure 1
 
