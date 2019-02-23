@@ -18,7 +18,7 @@ Figure 2
 
 Listing 1
 
-![Figure 4](iMoveView.png)
+![Figure 4aaaa](iMoveView.png)
 
 To evaluate a set of Move Method recommendations, the plug-in shows the evaluation results in a view (Figure 4). In this view, the user can see if a recommendation was validated by iMove or not and can also inspect the method or the target class. Moreover, the user can apply or preview the refactoring effect in the source code, by opening the Eclipse Move Method Assistant (Figure 3).
 
