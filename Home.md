@@ -1,5 +1,11 @@
 # iMove
-## OverView
+
+1. [Overview](#overview)
+2. [Installation](#installation)
+3. [Available Data](#available-data)
+4. [Evaluation Setup](#evaluation-setup) 
+
+## Overview
 
 iMove and available at [releases page](/brunohansen/iMove/releases/tag/v1.0.0), it's implemented in Java (1.8) as an Eclipse plug-in (Neon 3 Release 4.6.3). iMove not only allows the user to calculate the metrics and correlations but also to evaluate, in different ways, Move Method suggestions. iMove evaluates the effect of each refactoring suggestion on software quality, helping the user to determine whether refactoring should or not be applied.
 
