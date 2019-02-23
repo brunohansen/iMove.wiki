@@ -2,10 +2,11 @@
 
 iMove and available at [releases page](https://github.com/brunohansen/iMove/releases/), is implemented in Java (1.8) as an Eclipse plug-in (Neon 3 Release 4.6.3). iMove not only allows the user to calculate the metrics and correlations but also to evaluate, in different ways, Move Method suggestions. iMove evaluates the effect of each refactoring suggestion on software quality, helping the user to determine whether refactoring should or not be applied.
 
-## Metric Menu
+## Metrics
 
 iMove takes the source code of the software under development as input, allowing the calculation of metrics and evaluation of the Move Methods refactorings. To calculate a metric, the user selects the method or class and chooses the metric to be calculated from the menu (Figure 1). After this selection, iMove calculates the desired metric using one of the Equations CAMC and IUC for classes and one of the Equations MDC and MUC for methods.
 
+#### Metrics Menu
 ![Metric Menu](metricMenu.png "Figure 1")
 
 ## Move Method Menu
